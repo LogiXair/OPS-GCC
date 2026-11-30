@@ -313,5 +313,14 @@
   "tonnes": 939.5,
   "legs": 3626,
   "file": "day-035.json"
+ },
+ {
+  "day": 36,
+  "date": "2026-11-29",
+  "revenue_sar": 4742819,
+  "direct_cost_sar": 2617559,
+  "tonnes": 962.3,
+  "legs": 3686,
+  "file": "day-036.json"
  }
 ]
